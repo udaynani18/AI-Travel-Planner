@@ -297,7 +297,7 @@ section[data-testid="stSidebar"] li,
 section[data-testid="stSidebar"] label,
 section[data-testid="stSidebar"] a,
 section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] * {
-    color: #FFFFFF !important;
+    color:#E2E8F0 !important;
 }
 
 /* Sidebar buttons */
