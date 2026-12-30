@@ -32,12 +32,13 @@ html, body, [class*="css"] {
     font-family: 'Inter', sans-serif;
 }
 
+/* Main background */
 .stApp {
-    background: #F4F7FC;
+    background: #FFFFFF;
+    color: #000000;
 }
 
 /* Main container */
-
 .block-container {
     padding-top: 2rem;
     padding-bottom: 3rem;
@@ -45,7 +46,6 @@ html, body, [class*="css"] {
 }
 
 /* Hide Streamlit branding */
-
 #MainMenu {
     visibility: hidden;
 }
@@ -55,7 +55,6 @@ footer {
 }
 
 /* Hero section */
-
 .hero {
     background: linear-gradient(120deg, #102A43, #176B87, #27A6B8);
     padding: 38px;
@@ -78,10 +77,37 @@ footer {
     margin-bottom: 0;
 }
 
-/* Form section headings */
+/* All main text and generated data */
+.stApp p,
+.stApp span,
+.stApp label,
+.stApp li,
+.stApp td,
+.stApp th,
+.stMarkdown,
+.stMarkdown p,
+.stMarkdown li {
+    color: #000000;
+}
 
+/* All headings - dark blue */
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4,
+.stApp h5,
+.stMarkdown h1,
+.stMarkdown h2,
+.stMarkdown h3,
+.stMarkdown h4,
+.stMarkdown h5 {
+    color: #12355B !important;
+    font-weight: 700;
+}
+
+/* Form section headings */
 div[data-testid="stForm"] h3 {
-    color: #087E9B !important;
+    color: #12355B !important;
     font-size: 23px !important;
     font-weight: 800 !important;
     letter-spacing: 0.3px;
@@ -92,15 +118,14 @@ div[data-testid="stForm"] hr {
 }
 
 .section-subtitle {
-    color: #64748B;
+    color: #000000;
     font-size: 14px;
     margin-bottom: 20px;
 }
 
 /* Form card */
-
 div[data-testid="stForm"] {
-    background: white;
+    background: #FFFFFF;
     padding: 28px;
     border-radius: 18px;
     border: 1px solid #E2E8F0;
@@ -108,22 +133,32 @@ div[data-testid="stForm"] {
 }
 
 /* Labels */
-
 label {
-    color: #334155 !important;
+    color: #000000 !important;
     font-weight: 600 !important;
 }
 
 /* Input fields */
-
 div[data-baseweb="input"] input,
 div[data-baseweb="textarea"] textarea {
-    background: #F8FAFC !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
     border-radius: 10px !important;
+    -webkit-text-fill-color: #000000 !important;
+}
+
+div[data-baseweb="input"] input::placeholder,
+div[data-baseweb="textarea"] textarea::placeholder {
+    color: #666666 !important;
+    -webkit-text-fill-color: #666666 !important;
+}
+
+/* Select boxes and dropdown text */
+div[data-baseweb="select"] * {
+    color: #000000;
 }
 
 /* Buttons */
-
 .stButton > button,
 .stFormSubmitButton > button {
     background: linear-gradient(100deg, #176B87, #1597A5);
@@ -145,9 +180,8 @@ div[data-baseweb="textarea"] textarea {
 }
 
 /* Info cards */
-
 .info-card {
-    background: white;
+    background: #FFFFFF;
     border: 1px solid #E2E8F0;
     border-radius: 15px;
     padding: 20px;
@@ -155,20 +189,19 @@ div[data-baseweb="textarea"] textarea {
 }
 
 .info-card .card-label {
-    color: #64748B;
+    color: #000000;
     font-size: 13px;
     font-weight: 600;
 }
 
 .info-card .card-value {
-    color: #102A43;
+    color: #000000;
     font-size: 21px;
     font-weight: 800;
     margin-top: 7px;
 }
 
-/* Results */
-
+/* Results header */
 .result-header {
     background: linear-gradient(110deg, #102A43, #176B87);
     padding: 22px;
@@ -179,19 +212,34 @@ div[data-baseweb="textarea"] textarea {
 }
 
 .result-header h2 {
-    color: white;
+    color: white !important;
     margin: 0;
     font-size: 25px;
 }
 
 .result-header p {
-    color: #D9F2F7;
+    color: #D9F2F7 !important;
     margin-top: 8px;
     margin-bottom: 0;
 }
 
-/* Sidebar */
+/* Generated AI itinerary and result data */
+div[data-testid="stMarkdownContainer"] p,
+div[data-testid="stMarkdownContainer"] li,
+div[data-testid="stMarkdownContainer"] strong,
+div[data-testid="stMarkdownContainer"] em {
+    color: #000000;
+}
 
+/* Generated itinerary headings */
+div[data-testid="stMarkdownContainer"] h1,
+div[data-testid="stMarkdownContainer"] h2,
+div[data-testid="stMarkdownContainer"] h3,
+div[data-testid="stMarkdownContainer"] h4 {
+    color: #12355B !important;
+}
+
+/* Sidebar */
 section[data-testid="stSidebar"] {
     background: #102A43;
 }
@@ -205,16 +253,14 @@ section[data-testid="stSidebar"] .stButton > button {
 }
 
 /* Divider */
-
 hr {
     border-color: #E2E8F0;
 }
 
 /* Footer */
-
 .custom-footer {
     text-align: center;
-    color: #64748B;
+    color: #000000;
     font-size: 13px;
     padding: 25px 0 5px 0;
 }
@@ -593,7 +639,7 @@ with st.sidebar:
     st.markdown("### 📖 API Documentation")
 
     st.markdown(
-        "[Open FastAPI Swagger Docs](http://127.0.0.1:8000/docs)"
+        "[Open FastAPI Swagger Docs](https://ai-travel-planner-api-5od8.onrender.com/docs)"
     )
 
 
