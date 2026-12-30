@@ -138,19 +138,54 @@ label {
     font-weight: 600 !important;
 }
 
-/* Input fields */
-div[data-baseweb="input"] input,
-div[data-baseweb="textarea"] textarea {
-    background: #FFFFFF !important;
-    color: #000000 !important;
-    border-radius: 10px !important;
-    -webkit-text-fill-color: #000000 !important;
+/* =========================================================
+   INPUT FIELDS - WHITE BACKGROUND AND BLACK ENTERED TEXT
+   ========================================================= */
+
+/* Text input, number input and textarea outer backgrounds */
+div[data-baseweb="input"],
+div[data-baseweb="input"] > div,
+div[data-baseweb="textarea"],
+div[data-baseweb="textarea"] > div {
+    background-color: #FFFFFF !important;
 }
 
+/* Text and number input */
+div[data-baseweb="input"] input,
+.stTextInput input,
+.stNumberInput input {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    caret-color: #000000 !important;
+    border-radius: 10px !important;
+}
+
+/* Travel preferences textarea */
+div[data-baseweb="textarea"] textarea,
+.stTextArea textarea {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    caret-color: #000000 !important;
+    border-radius: 10px !important;
+}
+
+/* Input borders */
+div[data-baseweb="input"] > div,
+div[data-baseweb="textarea"] > div {
+    border: 1px solid #CBD5E1 !important;
+    border-radius: 10px !important;
+}
+
+/* Placeholder text */
 div[data-baseweb="input"] input::placeholder,
-div[data-baseweb="textarea"] textarea::placeholder {
+div[data-baseweb="textarea"] textarea::placeholder,
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder {
     color: #666666 !important;
     -webkit-text-fill-color: #666666 !important;
+    opacity: 1 !important;
 }
 
 /* Select boxes and dropdown text */
@@ -239,17 +274,36 @@ div[data-testid="stMarkdownContainer"] h4 {
     color: #12355B !important;
 }
 
-/* Sidebar */
+/* =========================================================
+   SIDEBAR - KEEP NAVY BACKGROUND AND MAKE EXPLORE WHITE
+   ========================================================= */
+
 section[data-testid="stSidebar"] {
-    background: #102A43;
+    background-color: #102A43 !important;
 }
 
-section[data-testid="stSidebar"] * {
-    color: white;
+/* Sidebar headings */
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3,
+section[data-testid="stSidebar"] h4 {
+    color: #FFFFFF !important;
 }
 
+/* Sidebar Explore content and other sidebar text */
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] li,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] a,
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] * {
+    color: #FFFFFF !important;
+}
+
+/* Sidebar buttons */
 section[data-testid="stSidebar"] .stButton > button {
-    background: #1597A5;
+    background: #1597A5 !important;
+    color: #FFFFFF !important;
 }
 
 /* Divider */
